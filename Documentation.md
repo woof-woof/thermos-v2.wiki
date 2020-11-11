@@ -1,1 +1,2 @@
-NodeMCU esp8266 spec sheet: https://www.handsontec.com/pdf_learn/esp8266-V10.pdf
+- NodeMCU esp8266 spec sheet: https://www.handsontec.com/pdf_learn/esp8266-V10.pdf
+- batteries: https://diyi0t.com/best-battery-for-esp8266/
