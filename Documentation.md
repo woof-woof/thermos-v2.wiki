@@ -1,0 +1,1 @@
+NodeMCU esp8266 spec sheet: https://www.handsontec.com/pdf_learn/esp8266-V10.pdf
