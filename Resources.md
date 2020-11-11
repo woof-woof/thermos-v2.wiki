@@ -4,4 +4,4 @@
 - powering: https://diyi0t.com/best-battery-for-esp8266/
 
 # DHT22
-https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf
+- spec sheet: https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf
