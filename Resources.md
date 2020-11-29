@@ -6,6 +6,7 @@
 
 ## Software
 - MAC Setup: http://www.robertprice.co.uk/robblog/nodemcu-lua-setup-using-mac/
+- ESPlorer: https://esp8266.ru/esplorer/
 
 # DHT22
 - spec sheet: https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf
